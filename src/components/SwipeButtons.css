@@ -1,0 +1,81 @@
+/* ---- Swipe Buttons ---- */
+.swipe-buttons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2xl);
+  padding: var(--space-xl) 0;
+}
+
+.swipe-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-sm);
+  transition: all var(--transition-spring);
+}
+
+.swipe-btn:disabled {
+  opacity: 0.4;
+  pointer-events: none;
+}
+
+.swipe-btn-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  transition: all var(--transition-spring);
+  border: 2px solid;
+}
+
+.swipe-btn-pass .swipe-btn-icon {
+  background: rgba(255, 71, 87, 0.1);
+  border-color: rgba(255, 71, 87, 0.3);
+  color: var(--error);
+}
+
+.swipe-btn-pass:hover .swipe-btn-icon {
+  background: rgba(255, 71, 87, 0.2);
+  border-color: var(--error);
+  transform: scale(1.15);
+  box-shadow: 0 0 24px rgba(255, 71, 87, 0.3);
+}
+
+.swipe-btn-pass:active .swipe-btn-icon {
+  transform: scale(0.95);
+}
+
+.swipe-btn-connect .swipe-btn-icon {
+  background: rgba(67, 233, 123, 0.1);
+  border-color: rgba(67, 233, 123, 0.3);
+  color: var(--success);
+  font-size: 1.8rem;
+}
+
+.swipe-btn-connect:hover .swipe-btn-icon {
+  background: rgba(67, 233, 123, 0.2);
+  border-color: var(--success);
+  transform: scale(1.15);
+  box-shadow: 0 0 24px rgba(67, 233, 123, 0.3);
+}
+
+.swipe-btn-connect:active .swipe-btn-icon {
+  transform: scale(0.95);
+}
+
+.swipe-btn-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  transition: color var(--transition-fast);
+}
+
+.swipe-btn:hover .swipe-btn-label {
+  color: var(--text-secondary);
+}

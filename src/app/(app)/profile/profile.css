@@ -1,0 +1,132 @@
+/* ---- Profile Page ---- */
+.profile-page {
+  padding: var(--space-2xl) var(--space-lg) var(--space-4xl);
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.profile-hero {
+  position: relative;
+  overflow: hidden;
+  padding: var(--space-3xl) var(--space-xl);
+  text-align: center;
+  margin-bottom: var(--space-xl);
+}
+
+.profile-hero-bg {
+  position: absolute;
+  inset: 0;
+  background: var(--accent-gradient);
+  opacity: 0.08;
+}
+
+.profile-hero-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.profile-hero-content h1 {
+  font-size: 1.8rem;
+  margin-top: var(--space-md);
+}
+
+.profile-location {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.profile-bio {
+  color: var(--text-secondary);
+  max-width: 500px;
+  line-height: 1.6;
+  margin-top: var(--space-sm);
+}
+
+/* Stats */
+.profile-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-md);
+  margin-bottom: var(--space-xl);
+}
+
+.profile-stat {
+  padding: var(--space-lg);
+  text-align: center;
+}
+
+.profile-stat-number {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  font-weight: 800;
+  line-height: 1;
+  margin-bottom: var(--space-xs);
+}
+
+.profile-stat-label {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* Sections */
+.profile-section {
+  padding: var(--space-xl);
+  margin-bottom: var(--space-lg);
+}
+
+.profile-section h3 {
+  margin-bottom: var(--space-lg);
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+}
+
+.profile-skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+}
+
+.profile-links {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.profile-link {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: var(--space-md);
+  border-radius: var(--radius-md);
+  background: var(--bg-glass);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+  transition: all var(--transition-fast);
+  text-decoration: none;
+}
+
+.profile-link:hover {
+  background: var(--bg-glass-hover);
+  border-color: var(--accent-primary);
+  color: var(--text-primary);
+}
+
+/* Actions */
+.profile-actions {
+  display: flex;
+  gap: var(--space-md);
+  justify-content: center;
+  padding-top: var(--space-xl);
+}
+
+@media (max-width: 640px) {
+  .profile-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

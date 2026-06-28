@@ -1,0 +1,89 @@
+/* ---- Connections Page ---- */
+.connections-page {
+  padding: var(--space-2xl) var(--space-lg);
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.connections-header {
+  text-align: center;
+  margin-bottom: var(--space-2xl);
+}
+
+.connections-header h1 {
+  font-size: 2rem;
+  margin-bottom: var(--space-xs);
+}
+
+.connections-header p {
+  color: var(--text-secondary);
+}
+
+.connections-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: var(--space-lg);
+}
+
+.connection-card {
+  overflow: hidden;
+  transition: transform var(--transition-base), box-shadow var(--transition-base);
+}
+
+.connection-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--glass-shadow), var(--accent-glow);
+}
+
+.connection-card-top {
+  display: flex;
+  justify-content: center;
+  padding: var(--space-xl) var(--space-xl) 0;
+}
+
+.connection-card-body {
+  padding: var(--space-lg) var(--space-xl) var(--space-xl);
+  text-align: center;
+}
+
+.connection-card-body h3 {
+  font-size: 1.15rem;
+  margin-bottom: var(--space-sm);
+}
+
+.connection-location {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-top: var(--space-sm);
+}
+
+.connection-bio {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+  margin-top: var(--space-sm);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.connection-footer {
+  margin-top: var(--space-md);
+  padding-top: var(--space-md);
+  border-top: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.connection-date {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.connection-links {
+  display: flex;
+  gap: var(--space-sm);
+}
